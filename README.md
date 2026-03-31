@@ -1,0 +1,1 @@
+Mapa atualizado, com todas as cidades do estado brasileiro do Rio Grande do Sul. Ajustado com as cidades Santana do Livramento, Vespasiano Corrêa, Westfália e Restinga Sêca, que antes estavam escritos incorretamente.
